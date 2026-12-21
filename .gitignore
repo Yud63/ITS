@@ -1,1 +1,36 @@
 # Danh sách file và thư mục Git bỏ qua
+
+# Python: file tạm và môi trường ảo
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Mật khẩu, khóa API
+.env
+.env.*
+!.env.example
+
+# Kết quả chạy: giữ thư mục, bỏ nội dung
+results/*
+!results/.gitkeep
+
+# File SUMO xuất ra khi chạy
+tripinfo*.xml
+queue*.xml
+fcd*.xml
+summary*.xml
+
+# Godot: bộ nhớ đệm
+.godot/
+
+# Mô hình AI (file nặng)
+*.pt
+*.onnx
+
+# File của hệ điều hành và VSCode
+.DS_Store
+Thumbs.db
+.vscode/
