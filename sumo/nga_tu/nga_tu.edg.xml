@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NV3: 8 đoạn đường, mỗi đoạn 3 làn, giới hạn 13.89 m/s (50 km/h). -->
+<edges>
+    <!-- Nhánh Tây: đi vào và đi ra -->
+    <edge id="W2C" from="W" to="C" numLanes="3" speed="13.89"/>
+    <edge id="C2W" from="C" to="W" numLanes="3" speed="13.89"/>
+    <!-- Nhánh Đông: đi vào và đi ra -->
+    <edge id="E2C" from="E" to="C" numLanes="3" speed="13.89"/>
+    <edge id="C2E" from="C" to="E" numLanes="3" speed="13.89"/>
+    <!-- Nhánh Bắc: đi vào và đi ra -->
+    <edge id="N2C" from="N" to="C" numLanes="3" speed="13.89"/>
+    <edge id="C2N" from="C" to="N" numLanes="3" speed="13.89"/>
+    <!-- Nhánh Nam: đi vào và đi ra -->
+    <edge id="S2C" from="S" to="C" numLanes="3" speed="13.89"/>
+    <edge id="C2S" from="C" to="S" numLanes="3" speed="13.89"/>
+</edges>

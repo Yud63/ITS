@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NV3: hướng rẽ của từng làn. Làn 0 sát lề phải, làn 2 sát tim đường. -->
+<!-- Mỗi nhánh 4 dòng: rẽ phải (làn 0), thẳng (làn 0), thẳng (làn 1), rẽ trái (làn 2). -->
+<connections>
+    <!-- Từ hướng Tây -->
+    <connection from="W2C" to="C2S" fromLane="0" toLane="0"/>
+    <connection from="W2C" to="C2E" fromLane="0" toLane="0"/>
+    <connection from="W2C" to="C2E" fromLane="1" toLane="1"/>
+    <connection from="W2C" to="C2N" fromLane="2" toLane="2"/>
+    <!-- Từ hướng Đông -->
+    <connection from="E2C" to="C2N" fromLane="0" toLane="0"/>
+    <connection from="E2C" to="C2W" fromLane="0" toLane="0"/>
+    <connection from="E2C" to="C2W" fromLane="1" toLane="1"/>
+    <connection from="E2C" to="C2S" fromLane="2" toLane="2"/>
+    <!-- Từ hướng Bắc -->
+    <connection from="N2C" to="C2W" fromLane="0" toLane="0"/>
+    <connection from="N2C" to="C2S" fromLane="0" toLane="0"/>
+    <connection from="N2C" to="C2S" fromLane="1" toLane="1"/>
+    <connection from="N2C" to="C2E" fromLane="2" toLane="2"/>
+    <!-- Từ hướng Nam -->
+    <connection from="S2C" to="C2E" fromLane="0" toLane="0"/>
+    <connection from="S2C" to="C2N" fromLane="0" toLane="0"/>
+    <connection from="S2C" to="C2N" fromLane="1" toLane="1"/>
+    <connection from="S2C" to="C2W" fromLane="2" toLane="2"/>
+</connections>
