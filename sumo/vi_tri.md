@@ -3,7 +3,6 @@
 - **Tên ngã tư:** Ngã tư Võ Oanh - Nguyễn Gia Trí (Thạnh Mỹ Tây, TP.HCM)
 - **Nguồn bản đồ:** Google Maps (zoom 19.77z)
 - **Thời điểm lấy dữ liệu:** 2027-01-02
-- **Quy ước góc / hướng:** (điền theo tab NV1 / Quy ước chung của nhóm)
 - **Tọa độ điểm ghim (lat, lon):** 10.804301, 106.715880
 - **Tọa độ tâm khung nhìn tham chiếu (lat, lon):** 10.8042474, 106.7160236
 
