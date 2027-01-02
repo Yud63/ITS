@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NV4: 12 xe thử, mỗi xe một hướng. Tên = nhánh vào_nhánh ra. -->
+<!-- Màu: vàng = rẽ phải, xanh lá = đi thẳng, xanh dương = rẽ trái. -->
+<routes>
+    <vType id="oto" vClass="passenger" length="4.5" minGap="2"/>
+
+    <!-- Từ hướng Tây -->
+    <trip id="W_S" type="oto" depart="0" from="W2C" to="C2S" color="1,1,0" departLane="best"/>
+    <trip id="W_E" type="oto" depart="5" from="W2C" to="C2E" color="0,1,0" departLane="best"/>
+    <trip id="W_N" type="oto" depart="10" from="W2C" to="C2N" color="0,0,1" departLane="best"/>
+
+    <!-- Từ hướng Đông -->
+    <trip id="E_N" type="oto" depart="15" from="E2C" to="C2N" color="1,1,0" departLane="best"/>
+    <trip id="E_W" type="oto" depart="20" from="E2C" to="C2W" color="0,1,0" departLane="best"/>
+    <trip id="E_S" type="oto" depart="25" from="E2C" to="C2S" color="0,0,1" departLane="best"/>
+
+    <!-- Từ hướng Bắc -->
+    <trip id="N_W" type="oto" depart="30" from="N2C" to="C2W" color="1,1,0" departLane="best"/>
+    <trip id="N_S" type="oto" depart="35" from="N2C" to="C2S" color="0,1,0" departLane="best"/>
+    <trip id="N_E" type="oto" depart="40" from="N2C" to="C2E" color="0,0,1" departLane="best"/>
+
+    <!-- Từ hướng Nam -->
+    <trip id="S_E" type="oto" depart="45" from="S2C" to="C2E" color="1,1,0" departLane="best"/>
+    <trip id="S_N" type="oto" depart="50" from="S2C" to="C2N" color="0,1,0" departLane="best"/>
+    <trip id="S_W" type="oto" depart="55" from="S2C" to="C2W" color="0,0,1" departLane="best"/>
+</routes>
